@@ -6,15 +6,6 @@ Ward-Beck Systems sub-assembly SA14-033. A circuit-board assembly used inside mo
 
 [microCOM](https://wardbecksystems.github.io/WBSps.ca/PAGES/microCOM.html)
 
-| Folder | What is in it |
-|---|---|
-| [SCHEMATICS/](SCHEMATICS/) | schematics, component layouts, OrCAD projects (SCHEMATICS/ORCAD) |
-| [MECHANICAL/](MECHANICAL/) | board outlines, brackets, assemblies |
-| [KICAD/](KICAD/) | the board files converted to KiCad (one folder per board issue), top and bottom renders |
-| [MANUALS/](MANUALS/) | parts lists, manual pages |
-| [PHOTOS/](PHOTOS/) | photographs of the board |
-| [OCR/](OCR/) | the note of every file |
-
 ## Drawings (in the module and console repos)
 
 - [19xx - 14-033-06-001 - SA14-033 CONTROLLER DAUGHTER BOARD ASSY. COMPONENT LAYOUT - ISS 2.jpg](https://wardbecksystems.github.io/WBSps.ca/PHOTOS/Drawings/19xx%20-%2014-033-06-001%20-%20SA14-033%20CONTROLLER%20DAUGHTER%20BOARD%20ASSY.%20COMPONENT%20LAYOUT%20-%20ISS%202.jpg)
