@@ -6,10 +6,18 @@ Ward-Beck Systems sub-assembly SA14-033. A circuit-board assembly used inside mo
 
 [microCOM](https://wardbecksystems.github.io/WBSps.ca/PAGES/microCOM.html)
 
-## Drawings (in the module and console repos)
+## Variants
 
-- [19xx - 14-033-06-001 - SA14-033 CONTROLLER DAUGHTER BOARD ASSY. COMPONENT LAYOUT - ISS 2.jpg](https://wardbecksystems.github.io/WBSps.ca/PHOTOS/Drawings/19xx%20-%2014-033-06-001%20-%20SA14-033%20CONTROLLER%20DAUGHTER%20BOARD%20ASSY.%20COMPONENT%20LAYOUT%20-%20ISS%202.jpg)
-- [1981 - microCOM - 14-033-06-001.jpg](https://wardbecksystems.github.io/WBSps.ca/Products/MICRO%20SERIES/microCOM/1981%20-%20microCOM%20-%2014-033-06-001.jpg)
+Drawing numbers read `14-033-tt-sss`: tt the kind of drawing (02 schematic, 06 component layout …), sss the variant (001 this board, 002 A, 003 B …).
+
+| Variant | Drawing numbers | Used in |
+|---|---|---|
+| SA14-033 | 14-033-02-001 (schematic) · 14-033-06-001 (component layout) |  |
+
+### SA14-033
+
+- B14-033-02-001.jpg · `RECOVERY.WBSPS-Not-Uploaded`
+- B14-033-06-001.jpg · `RECOVERY.WBSPS-Not-Uploaded`
 
 ---
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
